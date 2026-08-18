@@ -19,6 +19,16 @@ const Experience = () => {
       ]
     },
     {
+      role: 'Executive — Technical & Customer Support',
+      company: 'Hexaware Technologies',
+      duration: 'Dec 2024 – Feb 2025',
+      bullets: [
+        'Acted as the first line of support for customers, efficiently resolving technical and service-related issues through direct chat communication.',
+        'Collaborated with a dynamic team to swiftly troubleshoot and address customer needs, sustaining high service standards and satisfaction.',
+        'Documented customer inquiries, troubleshooting workflows, and issue resolutions to support continuous service improvement.'
+      ]
+    },
+    {
       role: 'Associate Trainer (Intern)',
       company: 'Faceprep',
       duration: '3 Months',
