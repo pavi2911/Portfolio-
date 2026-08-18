@@ -118,7 +118,7 @@ const Hero = () => {
               <span className="relative z-10">Let's Connect</span>
               <span className="absolute inset-0 bg-gray-700 transform scale-x-0 origin-left transition-transform duration-300 ease-out group-hover:scale-x-100 z-0"></span>
             </a>
-            <a href="/Pavithran_A_Resume.pdf" download className="inline-flex justify-center items-center gap-2 bg-white text-nearblack px-8 py-4 rounded-full font-medium hover:bg-gray-50 transition-transform hover:scale-105 active:scale-95 shadow-md border border-gray-100">
+            <a href="/Pavithran%20A.pdf" download="Pavithran A.pdf" className="inline-flex justify-center items-center gap-2 bg-white text-nearblack px-8 py-4 rounded-full font-medium hover:bg-gray-50 transition-transform hover:scale-105 active:scale-95 shadow-md border border-gray-100">
               <Download size={20} />
               Download CV
             </a>
